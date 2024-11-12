@@ -2,7 +2,7 @@
 Adopt Conda as the primary environment and package management tool for the Wind Turbine Optimization project.
 
 **Date:**  
-2024-11-12
+2024-10-23
 
 **Status:**  
 Accepted
@@ -46,7 +46,7 @@ The team has decided to use Conda for managing environments and dependencies due
 
 ## Revision History
 
-- **2024-11-12**: Initial ADR created and accepted for the use of Conda as the environment manager.
+- **2024-10-23**: Initial ADR created and accepted for the use of Conda as the environment manager.
 
 ---
 
