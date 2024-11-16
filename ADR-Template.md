@@ -1,17 +1,18 @@
-# Intro
-**Goal**: [Provide a concise title for the architecture decision]
-
-**Date**:[Specify the date when the decision was made]
-
-**Status**: [Choose one: Proposed, Accepted, Deprecated, Rejected]
-
-**Table of Contents**
+## **Table of Contents**
+* [Intro](#Intro)
 * [Context](#Context)
 * [Decision](#Decision)
 * [Consequences](#Consequences)
 * [Implementation](#Implementation)
 * [References](#References)
 * [Revision History](#Revision-History)
+
+## Intro
+**Goal**: [Provide a concise title for the architecture decision]
+
+**Date**:[Specify the date when the decision was made]
+
+**Status**: [Choose one: Proposed, Accepted, Deprecated, Rejected]
 
 ## Context
 [Explain the context and background that led to this architectural decision]
