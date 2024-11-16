@@ -1,4 +1,4 @@
-# Architecture Decision Record (ADR) Template
+# Intro
 **Goal**: [Provide a concise title for the architecture decision]
 
 **Date**:[Specify the date when the decision was made]
