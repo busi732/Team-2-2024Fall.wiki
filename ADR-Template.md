@@ -1,3 +1,5 @@
+**Author**: [Name]
+
 ## **Table of Contents**
 * [Intro](#Intro)
 * [Context](#Context)
