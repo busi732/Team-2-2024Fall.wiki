@@ -9,7 +9,7 @@
 * [References](#References)
 * [Revision History](#Revision-History)
 
-# Intro
+## Intro
 **Goal**: Select the best-fit Exploratory Data Analysis (EDA) tool for our project's needs.
 
 **Date**: 2024-11-16
