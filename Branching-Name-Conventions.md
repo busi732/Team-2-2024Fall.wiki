@@ -19,6 +19,22 @@ To maintain a clear and organized repository, we follow specific naming conventi
   - **Naming Convention**: `chore/<task-description>`
   - **Example**: `chore/update-dependencies`
 
+- **Test Branches**: Used for testing purposes or experimenting with new code that is not yet ready for production.
+  - **Naming Convention**: `test/<test-description>`
+  - **Example**: `test/try-new-library`
+
+- **Documentation Branches**: Used for updates to documentation files (README, Wiki, etc.).
+  - **Naming Convention**: `docs/<documentation-change>`
+  - **Example**: `docs/update-readme`
+
+- **Refactor Branches**: Used for non-functional changes to the codebase that improve structure, readability, or performance without adding new features or fixing bugs.
+  - **Naming Convention**: `refactor/<refactor-description>`
+  - **Example**: `refactor/improve-module-structure`
+
+- **Work in Progress (WIP) Branches**: Used to indicate that the branch is a work in progress, and the changes are not yet ready for merging.
+  - **Naming Convention**: `wip/<work-in-progress>`
+  - **Example**: `wip/initial-setup`
+
 #### General Guidelines
 - Use lowercase letters and hyphens to separate words for readability.
 - Be concise but descriptive; branch names should clearly indicate their purpose.
