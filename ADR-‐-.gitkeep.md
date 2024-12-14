@@ -66,6 +66,7 @@ The decision is to use `.gitkeep` as the standard approach for preserving empty 
 * **Clear Intent**: The presence of `.gitkeep` in an empty directory makes it obvious that the directory is intentionally preserved.
 * **Ease of Management**: Team members can immediately see which directories are being retained without needing to reference `.gitignore`.
 * **Best Practices**: Aligns with widely adopted Git practices, making it easier for new contributors to understand.
+
 **Trade-offs**
 * **Additional Files**: Each empty directory will contain a `.gitkeep` file, which may create minor repository clutter.
 * **Conventions**: Requires team members to understand the convention of `.gitkeep` (though it’s widely known).
@@ -75,15 +76,11 @@ The decision is to use `.gitkeep` as the standard approach for preserving empty 
 * Place a `.gitkeep` file in each directory that must remain in the repository, but does not yet contain any files.
 * Ensure `.gitkeep` files are descriptive if needed (e.g., including comments about the directory’s purpose).
 
-**Documentation**:
-* Add a note in the project’s CONTRIBUTING.md or equivalent documentation to explain the use of `.gitkeep` and how to handle empty directories.
-
 **Code Reviews**:
 * Review PRs to ensure empty directories that need to persist include `.gitkeep` files, and that unnecessary `.gitkeep` files are avoided.
 
 ## References
-* Git FAQ: Why does Git ignore empty directories?
-* StackOverflow: Use of `.gitkeep` vs `.gitignore`
+* [StackOverflow: Use of `.gitkeep` vs `.gitignore`](https://stackoverflow.com/questions/7229885/what-are-the-differences-between-gitignore-and-gitkeep)
 
 ## Revision History
-2024-12-14: Initial ADR created - `.gitkeep` for managing empty directories.
+2024-12-14: Clean-up ADR formatting
