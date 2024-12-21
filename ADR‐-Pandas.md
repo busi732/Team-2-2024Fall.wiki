@@ -1,5 +1,13 @@
 # ADR: Pandas for EDA and Feature Engineering
 
+## Table of Contents
+- [Intro](#intro)
+- [Context](#context)
+- [Decision](#decision)
+- [Consequences](#consequences)
+- [Implementation](#implementation)
+- [References](#references)
+- [Revision History](#revision-history)
 
 ---
 
