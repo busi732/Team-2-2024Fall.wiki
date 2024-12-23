@@ -28,20 +28,20 @@ This project aims to analyze IIOT data from EnergyCo’s wind turbines to uncove
 ## Project Documentation
 
 - [Home](Home.md) - Overview of the project
-- [Setup Guide](../README.md#project-setup-instructions) - Steps to set up the project
-- [Usage Instructions](../README.md#environment-usage) - How to use the project
-- [Contributing](../README.md#contributing-to-the-project) - How to contribute to the project
-- [Branching Name Conventions](Branching-Conventions.md) - Guidelines for naming branches to maintain consistency and clarity in version control.
-- [Current Modeling Approaches](Modeling-Approaches.md) - Summary of the machine learning and optimization approaches being used in the project.
+- [Setup Guide](https://github.com/busi732/Team-2-2024Fall?tab=readme-ov-file#project-setup-instructions) - Steps to set up the project
+- [Usage Instructions](https://github.com/busi732/Team-2-2024Fall?tab=readme-ov-file#environment-usage) - How to use the project
+- [Contributing](https://github.com/busi732/Team-2-2024Fall?tab=readme-ov-file#environment-usage) - How to contribute to the project
+- [Branching Name Conventions](https://github.com/busi732/Team-2-2024Fall/wiki/Branching-Name-Conventions) - Guidelines for naming branches to maintain consistency and clarity in version control.
+- [Current Modeling Approaches](https://github.com/busi732/Team-2-2024Fall/wiki/Current-Modeling-Approches) - Summary of the machine learning and optimization approaches being used in the project.
 ### Architectural Decision Records
-- [ADR ‐ .gitkeep](ADR‐.gitkeep.md) - Explanation of the use of `.gitkeep` files to ensure empty directories are tracked in Git.
-- [ADR ‐ Code Editor (VSCode) and Extension Configuration](ADR‐VSCode-Extensions.md) - Details on the recommended VSCode editor setup and essential extensions for the project.
-- [ADR ‐ EDA Tools](ADR‐EDA-Tools.md) - Justification for selected tools and libraries used during Exploratory Data Analysis (EDA).
-- [ADR ‐ ERD Tools](ADR‐ERD-Tools.md) - Overview of tools used for creating Entity-Relationship Diagrams (ERD) and their role in understanding data relationships.
-- [ADR ‐ Optimization Library](ADR‐Optimization-Library.md) - Rationale behind the choice of optimization libraries for maintenance and cost minimization strategies.
-- [ADR ‐ Pandas](ADR‐Pandas.md) - Discussion on using Pandas for efficient data manipulation and analysis.
-- [ADR ‐ Use of Conda for Environment and Dependency Management](ADR‐Conda-Environment.md) - Why Conda was chosen to manage dependencies and maintain reproducible environments.
-- [ADR ‐ Decision to Not Use DVC for Version Control](ADR‐No-DVC.md) - Explanation of why DVC was not adopted for version control and alternative approaches implemented.
+- [ADR ‐ .gitkeep](https://github.com/busi732/Team-2-2024Fall/wiki/ADR-%E2%80%90-.gitkeep) - Explanation of the use of `.gitkeep` files to ensure empty directories are tracked in Git.
+- [ADR ‐ Code Editor and Extension Configuration](https://github.com/busi732/Team-2-2024Fall/wiki/ADR-%E2%80%90-Code-Editor-(VSCode)-and-Extension-Configuration) - Details on the recommended VSCode editor setup and essential extensions for the project.
+- [ADR ‐ EDA Tools](https://github.com/busi732/Team-2-2024Fall/wiki/ADR-%E2%80%90-EDA-Tools) - Justification for selected tools and libraries used during Exploratory Data Analysis (EDA).
+- [ADR ‐ ERD Tools](https://github.com/busi732/Team-2-2024Fall/wiki/ADR-%E2%80%90-ERD-Tools) - Overview of tools used for creating Entity-Relationship Diagrams (ERD) and their role in understanding data relationships.
+- [ADR ‐ Optimization Library](https://github.com/busi732/Team-2-2024Fall/wiki/ADR-%E2%80%90-Optimization-Library) - Rationale behind the choice of optimization libraries for maintenance and cost minimization strategies.
+- [ADR ‐ Pandas](https://github.com/busi732/Team-2-2024Fall/wiki/ADR-%E2%80%90-Pandas) - Discussion on using Pandas for efficient data manipulation and analysis.
+- [ADR ‐ Use of Conda for Environment and Dependency Management](https://github.com/busi732/Team-2-2024Fall/wiki/ADR%E2%80%90-Use-of-Conda-for-Environment-and-Dependency-Management) - Why Conda was chosen to manage dependencies and maintain reproducible environments.
+- [ADR ‐ Decision to Not Use DVC for Version Control](https://github.com/busi732/Team-2-2024Fall/wiki/ADR%E2%80%90Decision-to-Not-Use-DVC-for-Version-Control) - Explanation of why DVC was not adopted for version control and alternative approaches implemented.
 
 
 ### Project Structure
